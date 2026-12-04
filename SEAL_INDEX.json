@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "iop2-meta-research-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/iop2-meta-research-2026-11-29/",
+   "decision_id": "fd_0ae09dbe4eb7416aa289313a",
+   "ip_flagged": 0,
+   "merkle_root": "d58080e678da227800f3118c3a4608f513f6f27c780e9c6c711d1280c031a2e8",
+   "seal_label": "OMEGA-000000931",
+   "seal_number": 931,
+   "sealed_at": "2026-11-29T14:22:36Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_iop2_offline.py: exit 0 \u00b7 }"
+  }
+ }
+}

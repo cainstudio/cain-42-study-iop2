@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "iop2-meta-research-2026-11-29",
+  "seal": "OMEGA-000000931",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-29T14:22:36Z",
+  "sealed_merkle_root": "d58080e678da227800f3118c3a4608f513f6f27c780e9c6c711d1280c031a2e8",
+  "root_matches": true,
+  "study_verdict": "RSI1_RSI2_CUMULATIVE_META_SUPPORTED_RSI3_PLATEAU"
+ }
+]
